@@ -161,7 +161,7 @@ NOTE: 如果您沒有連接器，則無法從本機電腦進行更新，只能�
 
 當您從BlueXP控制台發現本機ONTAP叢集時，您現在將看到一個選項：
 
-image:https://raw.githubusercontent.com/NetAppDocs/storage-management-ontap-onprem/main/media/screenshot-discover-on-prem-ontap.png["螢幕截圖顯示了創建工作環境時可用的 Discover on-premises ONTAP選項"]
+image:screenshot-discover-on-prem-ontap.png["螢幕截圖顯示了創建工作環境時可用的 Discover on-premises ONTAP選項"]
 
 以前，直接發現和使用連接器的發現有單獨的流程。這兩個選項仍然可用，但合併為一個流程。
 
@@ -208,7 +208,7 @@ https://docs.netapp.com/us-en/storage-management-ontap-onprem/task-discovering-o
 
 對於透過連接器發現的本機ONTAP集群， BlueXP中的標準視圖現在顯示透過系統管理員或ONTAP CLI 建立的FlexGroup區。您也可以透過複製、編輯設定、刪除等方式管理這些磁碟區。
 
-image:https://raw.githubusercontent.com/NetAppDocs/storage-management-ontap-onprem/main/media/screenshot-flexgroup-volumes.png["螢幕截圖顯示了本機ONTAP叢集的磁碟區頁面上的FlexGroup磁碟區。"]
+image:screenshot-flexgroup-volumes.png["螢幕截圖顯示了本機ONTAP叢集的磁碟區頁面上的FlexGroup磁碟區。"]
 
 BlueXP不支援創建FlexGroup磁碟區。您需要繼續使用系統管理員或 CLI 來建立FlexGroup磁碟區。
 
@@ -226,7 +226,7 @@ BlueXP不支援創建FlexGroup磁碟區。您需要繼續使用系統管理員�
 
 您還可以查看有關與其他BlueXP服務整合的詳細信息，這些服務支援資料分層、資料複製和備份。
 
-image:https://raw.githubusercontent.com/NetAppDocs/storage-management-ontap-onprem/main/media/screenshot-overview.png["顯示本機ONTAP叢集概覽頁面的螢幕截圖。"]
+image:screenshot-overview.png["顯示本機ONTAP叢集概覽頁面的螢幕截圖。"]
 
 
 
@@ -235,7 +235,7 @@ image:https://raw.githubusercontent.com/NetAppDocs/storage-management-ontap-onpr
 
 我們重新設計了卷頁面，以提供集群上卷的摘要。摘要顯示了磁碟區的總數、已配置容量、已使用和預留容量以及分層資料量。
 
-image:https://raw.githubusercontent.com/NetAppDocs/storage-management-ontap-onprem/main/media/screenshot-volumes.png["顯示本地ONTAP叢集的磁碟區頁面的螢幕截圖。"]
+image:screenshot-volumes.png["顯示本地ONTAP叢集的磁碟區頁面的螢幕截圖。"]
 
 
 

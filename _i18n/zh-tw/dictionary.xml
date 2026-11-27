@@ -227,7 +227,6 @@
   <block id="c7f5c1a75acc58c6f004efc0ce1eba09" category="list-text">*附件（選購）*：一次最多上傳五個附件。</block>
   <block id="bfa80e7aaad6da353b431bff3a0e12d6" category="paragraph">每個附件檔案大小限制為 25 MB。支援以下檔案副檔名：txt、log、pdf、jpg/jpeg、rtf、doc/docx、xls/xlsx 和 csv。</block>
   <block id="baaf0e61add7d12cf8d12e023d5aef18" category="inline-image-macro">建立案例表單的螢幕截圖，可讓您向NetApp支援建立案例。</block>
-  <block id="77c89527ec8a9f89b24c5579d19b3b4b" category="paragraph"><block ref="77c89527ec8a9f89b24c5579d19b3b4b" category="inline-image-macro-rx" type="image"></block></block>
   <block id="bd965e38a0c9cf27aa1bde099308e23f" category="paragraph-title">完成後</block>
   <block id="18f487556417bb6d9721a7005ae097c9" category="paragraph">將會出現一個彈出窗口，其中顯示您的支援案例編號。NetApp支援專家將審查您的案例並儘快回覆您。</block>
   <block id="0ff9b4b8684b9e03c9c1e1320935eae3" category="paragraph">若要查看支援案例的歷史記錄，您可以選擇*設定&gt;時間軸*並尋找名為「建立支援案例」的操作。最右邊的按鈕可讓您展開操作以查看詳細資訊。</block>
@@ -253,9 +252,7 @@
   <block id="059e856250b59be3069246887b74a23c" category="list-text">透過選擇精確的日期範圍或選擇不同的時間範圍來修改日期範圍。</block>
   <block id="a1bb576be9e5a356290f231efb51b3f5" category="list-text">過濾列的內容。</block>
   <block id="1c6ea5ef583389e18e7d7bda70beaa71" category="inline-image-macro">表格中出現的加號圖標</block>
-  <block id="8ac6be88c1aa79062825a147fb263b0e" category="list-text">透過選擇<block ref="500a336e7ba1c54bcffba4e27bda4eb6" category="inline-image-macro-rx" type="image"></block>然後選擇您想要顯示的列。</block>
   <block id="ad0ae9ea1f2e8d973a9a0f6bb169f494" category="inline-image-macro">表格最後一列出現的帶有三個點的圖標</block>
-  <block id="049b7b9fab1242f5e715952973c9474d" category="list-text">透過選擇管理現有案例<block ref="7381d9baeaf62eb099ce84f1a21ed5ca" category="inline-image-macro-rx" type="image"></block>並選擇其中一個可用選項：</block>
   <block id="6d9dd74e7709ef802d299966f7898f6b" category="list-text">*查看案例*：查看有關特定案例的完整詳細資訊。</block>
   <block id="8e6b52a532a4fbbfc98dca3ebfa5f1e6" category="list-text">*更新案例說明*：提供有關您的問題的更多詳細信息，或選擇*上傳文件*以附加最多五個文件。</block>
   <block id="bb6d5d351525342dd6b3cf4d15b6f298" category="list-text">*結案*：提供有關結案原因的詳細信息，然後選擇*結案*。</block>
@@ -468,7 +465,6 @@
   <block id="44a722c1e42cdb4002c75bb29403670b" category="section-title">BlueXP控制台的單一發現選項</block>
   <block id="7023e56782327af6f409e1889ae33345" category="paragraph">當您從BlueXP控制台發現本機ONTAP叢集時，您現在將看到一個選項：</block>
   <block id="d70ed695b081fff2505f285b0540727b" category="inline-image-macro">螢幕截圖顯示了創建工作環境時可用的 Discover on-premises ONTAP選項</block>
-  <block id="16f044147dbed62a5d79cc67ff4c4e12" category="paragraph"><block ref="16f044147dbed62a5d79cc67ff4c4e12" category="inline-image-macro-rx" type="image"></block></block>
   <block id="3d85937cd401956877664b5f7128cc5d" category="paragraph">以前，直接發現和使用連接器的發現有單獨的流程。這兩個選項仍然可用，但合併為一個流程。</block>
   <block id="251a667be8662557b7aba30c53380da3" category="paragraph">當您啟動發現流程時， BlueXP會如下發現叢集：</block>
   <block id="02067bb3de9c60175abe8c4b7d81c3c2" category="list-text">如果您有一個與ONTAP叢集連接的活動連接器， BlueXP將使用該連接器來發現和管理叢集。</block>
@@ -488,18 +484,15 @@
   <block id="ee1ef6cf0f3971b44eb2abcac958fb8d" category="section-title">FlexGroup卷</block>
   <block id="c712ad51a932168a912654cc42bbce87" category="paragraph">對於透過連接器發現的本機ONTAP集群， BlueXP中的標準視圖現在顯示透過系統管理員或ONTAP CLI 建立的FlexGroup區。您也可以透過複製、編輯設定、刪除等方式管理這些磁碟區。</block>
   <block id="2907843476579cb2696e8e0e783a2a07" category="inline-image-macro">螢幕截圖顯示了本機ONTAP叢集的磁碟區頁面上的FlexGroup磁碟區。</block>
-  <block id="dc5b52fbc51f76a35c3e45df4d428946" category="paragraph"><block ref="dc5b52fbc51f76a35c3e45df4d428946" category="inline-image-macro-rx" type="image"></block></block>
   <block id="1c081854506aed2f757f753e779bc45f" category="paragraph">BlueXP不支援創建FlexGroup磁碟區。您需要繼續使用系統管理員或 CLI 來建立FlexGroup磁碟區。</block>
   <block id="f7ba76d5c9beab0576f118a6254843e9" category="section-title">2022年9月18日</block>
   <block id="c8328d07fc05c4708c68f547ce6f5e77" category="section-title">新的概覽頁面</block>
   <block id="8e41db9b51f790909ef80a064153f722" category="paragraph">我們引入了一個新的概覽頁面，提供有關本地ONTAP叢集的關鍵詳細資訊。例如，您現在可以查看儲存效率、容量分佈和系統資訊等詳細資訊。</block>
   <block id="d35ea0fa6a3d81047f0a36a7dfac1c07" category="paragraph">您還可以查看有關與其他BlueXP服務整合的詳細信息，這些服務支援資料分層、資料複製和備份。</block>
   <block id="fba766c98683be4af93f93b5d7909f1e" category="inline-image-macro">顯示本機ONTAP叢集概覽頁面的螢幕截圖。</block>
-  <block id="78b1fedbe8da959c777a0ee21f8ffd2b" category="paragraph"><block ref="78b1fedbe8da959c777a0ee21f8ffd2b" category="inline-image-macro-rx" type="image"></block></block>
   <block id="c76ff3fb4e35074fc6f04c1cb8ea02af" category="section-title">重新設計的捲頁</block>
   <block id="99cbfcbab5c608668044fc3849d8db46" category="paragraph">我們重新設計了卷頁面，以提供集群上卷的摘要。摘要顯示了磁碟區的總數、已配置容量、已使用和預留容量以及分層資料量。</block>
   <block id="2f82cdfc06b6747c85937b5cceabaaee" category="inline-image-macro">顯示本地ONTAP叢集的磁碟區頁面的螢幕截圖。</block>
-  <block id="c88a605be9a3ab0b60a88e3190ea5a35" category="paragraph"><block ref="c88a605be9a3ab0b60a88e3190ea5a35" category="inline-image-macro-rx" type="image"></block></block>
   <block id="f8b475a3fefebada77a30229238d0a1a" category="section-title">2022年6月7日</block>
   <block id="ffe3ec3b5faef58a758d9449470882a0" category="section-title">新的高級視圖</block>
   <block id="5549a52d6578bcb66138c7319ef4ea11" category="paragraph">如果您需要對ONTAP內部部署叢集執行高階管理，則可以使用ONTAP系統管理器（ ONTAP系統提供的管理介面）執行此操作。我們已將系統管理器介面直接包含在雲端管理器中，讓您無需離開雲端管理器即可進行高階管理。</block>
@@ -556,9 +549,16 @@
   <block id="2ddee4e80b9a154cfc971c7cf4848736" category="section-title">查看許可證和合約詳情</block>
   <block id="2727f68982ff25e8b3c57e026120561d" category="section-title">2025年12月8日</block>
   <block id="426c031f387e762bb968fd54671cf5a6" category="paragraph">&lt;stdin&gt; 中存在未解析的指令 - include::_whatsnew/2025-12-08.adoc[]</block>
-  <block id="38fc1b337c0ea26463916fc2913205c1" category="paragraph"><block ref="38fc1b337c0ea26463916fc2913205c1" category="inline-image-macro-rx" type="image"></block></block>
-  <block id="7019a39846e9a2c7f7a80eaba91e4a41" category="paragraph"><block ref="7019a39846e9a2c7f7a80eaba91e4a41" category="inline-image-macro-rx" type="image"></block></block>
-  <block id="1d593c3f7480ada9580d93cd753c3f93" category="paragraph">這是系統產生的與您的電子郵件地址對應的 ID。您可以在 *NSS Management* 頁面的 <block ref="5444f6f0c3983523c8933a1864b2b390" category="inline-image-macro-rx" type="image"></block> 選單中找到您的電子郵件地址。</block>
-  <block id="872eaae7deb6035c20f9bfe6deefd03d" category="list-text">如果您需要刷新登入憑證令牌，<block ref="5444f6f0c3983523c8933a1864b2b390" category="inline-image-macro-rx" type="image"></block> 選單中還有一個「更新憑證」選項。</block>
   <block id="0e73bcc1150ea290623f3baa4a8d76c6" category="summary">您可以從「訂閱和授權」頁面檢視每個內部部署 ONTAP 叢集的合約詳細資料。</block>
+  <block id="6a01d74a3f012349cadafc7f0c97c86d" category="paragraph"><block ref="6a01d74a3f012349cadafc7f0c97c86d" category="inline-image-macro-rx" type="image"></block></block>
+  <block id="e461a14ef18284f75a2b6063d614da64" category="list-text">選取 <block ref="561341289de713dd5ea2cd49d1743cab" category="inline-image-macro-rx" type="image"></block>，然後選擇要顯示的欄，即可變更表格中顯示的欄。</block>
+  <block id="cb70a108f4a6413201209cb4b6024938" category="list-text">透過選取 <block ref="babe7781192bcd33c63a8532a0937e8b" category="inline-image-macro-rx" type="image"></block> 並選取其中一個可用選項來管理現有案例：</block>
+  <block id="9c0825883c050c64e9b59af470120939" category="paragraph"><block ref="9c0825883c050c64e9b59af470120939" category="inline-image-macro-rx" type="image"></block></block>
+  <block id="357be4e47fe6e7132dca092006062510" category="paragraph"><block ref="357be4e47fe6e7132dca092006062510" category="inline-image-macro-rx" type="image"></block></block>
+  <block id="848755f433bd66788db4d5c6e554252d" category="paragraph">這是系統產生的與您的電子郵件地址對應的 ID。您可以在 *NSS Management* 頁面的 <block ref="6a3f89871d33c6cbc194f4f6a8275a65" category="inline-image-macro-rx" type="image"></block> 選單中找到您的電子郵件地址。</block>
+  <block id="5c680c883d2069f8039766ada41f7c1f" category="list-text">如果您需要刷新登入憑證令牌，<block ref="6a3f89871d33c6cbc194f4f6a8275a65" category="inline-image-macro-rx" type="image"></block> 選單中還有一個「更新憑證」選項。</block>
+  <block id="e39195169f79da1d54d0c0725b411440" category="paragraph"><block ref="e39195169f79da1d54d0c0725b411440" category="inline-image-macro-rx" type="image"></block></block>
+  <block id="9a520156636a3301aa28c10da0ea884c" category="paragraph"><block ref="9a520156636a3301aa28c10da0ea884c" category="inline-image-macro-rx" type="image"></block></block>
+  <block id="e3248824c258185e84c7d26ae052fe6a" category="paragraph"><block ref="e3248824c258185e84c7d26ae052fe6a" category="inline-image-macro-rx" type="image"></block></block>
+  <block id="5718dd9990408465272ece5bca67a728" category="paragraph"><block ref="5718dd9990408465272ece5bca67a728" category="inline-image-macro-rx" type="image"></block></block>
 </blocks>
